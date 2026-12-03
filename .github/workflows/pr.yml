@@ -16,8 +16,8 @@ on:
           - "macos-26"
 
 env:
-  RUBY_VERSION: "4.0"
-  XCODE_VERSION: "26.2"
+  RUBY_VERSION: ${{ vars.RUBY_VERSION }}
+  XCODE_VERSION: ${{ vars.XCODE_VERSION }}
 
 jobs:
   pr:

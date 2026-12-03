@@ -32,8 +32,8 @@ env:
   SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
 
   CURRENT_BUILD_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-  RUBY_VERSION: "4.0"
-  XCODE_VERSION: "26.2"
+  RUBY_VERSION: ${{ vars.RUBY_VERSION }}
+  XCODE_VERSION: ${{ vars.XCODE_VERSION }}
 
 jobs:
   main:
